@@ -17,12 +17,28 @@ Example output:
   ABI Supported: x86,armeabi-v7a,armeabi
   OpenGL ES: 3.0
   ```
-## ⚙️ Requirements
-- Linux (any GRUB-based system).
-- root access (for Full installation)
-- bsdtar
-- libcdio
-- mkfs.ext4 (optional for data image creation)
+## Installation
+
+### Requirements
+
+* Linux (any GRUB-based system).
+* root access (for Full installation)
+* bsdtar
+* libcdio
+* mkfs.ext4 (optional for data image creation)
+
+### Using the installer script
+
+```bash
+chmod a+x installer.sh
+./installer.sh install
+```
+
+To uninstall:
+
+```bash
+./installer.sh uninstall
+```
 
 ## Usage
 ```

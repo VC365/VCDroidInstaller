@@ -36,7 +36,7 @@ Usage: vcdroid-installer [ISO Path | -i,--iso | -f,--folder | -h,--help | -v,--v
 ```bash
 git clone https://github.com/yourname/vcdroid
 cd vcdroid
-shards build
+shards build -p
 ```
 
 ## Contributing
